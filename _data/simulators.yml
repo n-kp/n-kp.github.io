@@ -12,10 +12,10 @@
   label: 屈折率・全反射
   url: /posts/refraction/
   description: 入射角や屈折率を変え、境界面での反射・透過を観察する。
-- name: Lens
+- name: レンズの基本
   version: '1.1'
   label: レンズ・集光
-  url: /optics/lens/
+  url: /posts/lens/
   description: レンズの種類や向き、波長を変え、光の集まり方を観察する。
 - name: Focus
   version: '1.1'
