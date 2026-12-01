@@ -17,8 +17,8 @@
   label: レンズ・集光
   url: /posts/lens/
   description: レンズの種類や向き、波長を変え、光の集まり方を観察する。
-- name: Focus
+- name: 集光
   version: '1.1'
-  label: 集光・収差・焦点近傍の強度
-  url: /optics/focus/
+  label: 焦点の広がりを読む
+  url: /posts/focus/
   description: レンズの種類や波長を変え、焦点近傍の強度分布と収差を比較する。
