@@ -35,9 +35,7 @@ script_includes:
 
       {% if jekyll.environment == 'production' %}
         {% assign counter_path = page.url | absolute_url | split: '://' | last %}
-        <img class="ms-3 align-middle" height="18" alt="この記事の累計閲覧数"
-          src="https://hits.sh/{{ counter_path | escape }}index.svg?label=%E9%96%B2%E8%A6%A7&amp;color=667078&amp;labelColor=535b62"
-          referrerpolicy="no-referrer">
+        <img src="https://hits.sh/{{ counter_path | escape }}index.svg?label=%E9%96%B2%E8%A6%A7&amp;color=667078&amp;labelColor=535b62" class="ms-3 align-middle" height="18" alt="この記事の累計閲覧数" referrerpolicy="no-referrer">
       {% endif %}
 
       {% if page.image %}
